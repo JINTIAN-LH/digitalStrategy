@@ -1,0 +1,200 @@
+{
+  "method": "grid_search",
+  "original": {
+    "lookback_days": 15,
+    "top_k": 5,
+    "rebalance_days": 20,
+    "min_momentum": -0.05
+  },
+  "best": {
+    "lookback_days": 10,
+    "top_k": 5,
+    "rebalance_days": 10,
+    "min_momentum": -0.08,
+    "return": -0.025099999999999997,
+    "max_dd": 0.1605,
+    "sharpe": -0.51
+  },
+  "all": [
+    {
+      "lookback_days": 10,
+      "top_k": 5,
+      "rebalance_days": 10,
+      "min_momentum": -0.08,
+      "return": -0.025099999999999997,
+      "max_dd": 0.1605,
+      "sharpe": -0.51
+    },
+    {
+      "lookback_days": 15,
+      "top_k": 4,
+      "rebalance_days": 5,
+      "min_momentum": 0.0,
+      "return": -0.0277,
+      "max_dd": 0.1594,
+      "sharpe": -0.38
+    },
+    {
+      "lookback_days": 10,
+      "top_k": 5,
+      "rebalance_days": 10,
+      "min_momentum": -0.05,
+      "return": -0.0333,
+      "max_dd": 0.1611,
+      "sharpe": -0.56
+    },
+    {
+      "lookback_days": 10,
+      "top_k": 4,
+      "rebalance_days": 10,
+      "min_momentum": -0.02,
+      "return": -0.0336,
+      "max_dd": 0.151,
+      "sharpe": -0.58
+    },
+    {
+      "lookback_days": 15,
+      "top_k": 5,
+      "rebalance_days": 5,
+      "min_momentum": 0.0,
+      "return": -0.0345,
+      "max_dd": 0.156,
+      "sharpe": -0.42
+    },
+    {
+      "lookback_days": 15,
+      "top_k": 4,
+      "rebalance_days": 20,
+      "min_momentum": -0.02,
+      "return": -0.0352,
+      "max_dd": 0.15109999999999998,
+      "sharpe": -0.47
+    },
+    {
+      "lookback_days": 10,
+      "top_k": 5,
+      "rebalance_days": 10,
+      "min_momentum": -0.02,
+      "return": -0.0361,
+      "max_dd": 0.161,
+      "sharpe": -0.57
+    },
+    {
+      "lookback_days": 15,
+      "top_k": 4,
+      "rebalance_days": 5,
+      "min_momentum": -0.08,
+      "return": -0.0366,
+      "max_dd": 0.1536,
+      "sharpe": -0.42
+    },
+    {
+      "lookback_days": 10,
+      "top_k": 5,
+      "rebalance_days": 5,
+      "min_momentum": -0.08,
+      "return": -0.0381,
+      "max_dd": 0.1548,
+      "sharpe": -0.59
+    },
+    {
+      "lookback_days": 15,
+      "top_k": 4,
+      "rebalance_days": 10,
+      "min_momentum": -0.02,
+      "return": -0.0383,
+      "max_dd": 0.1562,
+      "sharpe": -0.43
+    },
+    {
+      "lookback_days": 10,
+      "top_k": 4,
+      "rebalance_days": 5,
+      "min_momentum": -0.08,
+      "return": -0.038900000000000004,
+      "max_dd": 0.1553,
+      "sharpe": -0.58
+    },
+    {
+      "lookback_days": 10,
+      "top_k": 3,
+      "rebalance_days": 10,
+      "min_momentum": -0.08,
+      "return": -0.0394,
+      "max_dd": 0.1547,
+      "sharpe": -0.66
+    },
+    {
+      "lookback_days": 10,
+      "top_k": 4,
+      "rebalance_days": 20,
+      "min_momentum": -0.08,
+      "return": -0.0398,
+      "max_dd": 0.1635,
+      "sharpe": -0.62
+    },
+    {
+      "lookback_days": 15,
+      "top_k": 5,
+      "rebalance_days": 5,
+      "min_momentum": -0.08,
+      "return": -0.04019999999999999,
+      "max_dd": 0.1531,
+      "sharpe": -0.45
+    },
+    {
+      "lookback_days": 15,
+      "top_k": 4,
+      "rebalance_days": 20,
+      "min_momentum": -0.08,
+      "return": -0.0414,
+      "max_dd": 0.1664,
+      "sharpe": -0.52
+    },
+    {
+      "lookback_days": 15,
+      "top_k": 4,
+      "rebalance_days": 20,
+      "min_momentum": -0.05,
+      "return": -0.0414,
+      "max_dd": 0.1664,
+      "sharpe": -0.52
+    },
+    {
+      "lookback_days": 15,
+      "top_k": 4,
+      "rebalance_days": 5,
+      "min_momentum": -0.05,
+      "return": -0.0416,
+      "max_dd": 0.1559,
+      "sharpe": -0.44
+    },
+    {
+      "lookback_days": 15,
+      "top_k": 3,
+      "rebalance_days": 5,
+      "min_momentum": 0.0,
+      "return": -0.0417,
+      "max_dd": 0.16399999999999998,
+      "sharpe": -0.53
+    },
+    {
+      "lookback_days": 15,
+      "top_k": 4,
+      "rebalance_days": 10,
+      "min_momentum": 0.0,
+      "return": -0.0424,
+      "max_dd": 0.162,
+      "sharpe": -0.44
+    },
+    {
+      "lookback_days": 15,
+      "top_k": 5,
+      "rebalance_days": 5,
+      "min_momentum": -0.05,
+      "return": -0.0438,
+      "max_dd": 0.1533,
+      "sharpe": -0.46
+    }
+  ]
+}

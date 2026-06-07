@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip list *)",
+      "Bash(findstr /I \"stable-baseline gym torch numpy pandas scipy\")",
+      "Bash(python -c \"from data.fetcher import ETFFetcher; f = ETFFetcher\\(\\); print\\('Fetcher OK'\\); d = f.get_all_etf_history\\('20230101', '20260605', use_cache=True, apply_filters=True\\); print\\(f'ETFs: {len\\(d\\)}'\\); dates = sorted\\(set\\(\\).union\\(*[set\\(df.index\\) for df in d.values\\(\\)]\\)\\); print\\(f'Trading days: {len\\(dates\\)}, Range: {dates[0]} to {dates[-1]}'\\)\")"
+    ]
+  }
+}
